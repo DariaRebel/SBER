@@ -1,6 +1,4 @@
 import { TaskCard } from "entities/task/ui/TaskCard";
-//import { Task } from "entities/task/model/types";
-//import { Filter } from "features/taskList/model/useTasks"
 import { useTasks } from 'features/taskList/model/useTasks';
 import styles from "./TaskList.module.css";
 
