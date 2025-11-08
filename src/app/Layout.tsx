@@ -13,7 +13,7 @@ import styles from "./App.module.css";
             <div className={styles.body}>
                 <Outlet />
             </div>
-            <footer className={styles.foot}> @2025 homework 1</footer> 
+            <footer className={styles.foot}> @2025 homework 8</footer> 
 
         </div>
     )
